@@ -24,23 +24,24 @@
 
 ## about me
 
-🌵 Computer Science / Computer Engineering student from Brazil  
-💻 Learning programming, databases, networks and interfaces  
-🎧 Tech, cute design, GitHub, Linux and coffee lover  
-📚 Currently studying: JAVA, TypeScript and DevOps 
+- Computer Science / Computer Engineering student from Brazil  
+- Learning programming, databases, networks and interfaces  
+- Tech, cute design, GitHub, Linux and coffee lover  
+- Currently studying: JAVA, TypeScript and DevOps 
 
 ---
 
-## current semester — 2026/2
+## featured projects
 
-| repository | description |
-| --- | --- |
-| [💻 desenvolvimento-de-sistemas](https://github.com/brureads/desenvolvimento-de-sistemas) | Java desktop development, activities and projects using Eclipse |
-| [⚙️ integracao-devops](https://github.com/brureads/integracao-devops) | DevOps studies, activities and practices |
-| [📋 engenharia-de-requisitos](https://github.com/brureads/engenharia-de-requisitos) | requirements engineering activities, projects and documentation |
-| [🧠 metodologia-desenvolvimento-sistemas](https://github.com/brureads/metodologia-desenvolvimento-sistemas) | notes, activities and projects about software development methodologies |
+| project | description | technologies |
+| --- | --- | --- |
+| 🚗 [Garagem Digital](https://github.com/brureads/garagem-digital) | Vehicle explorer with FIPE prices, public APIs and cloud-based favorites. | `JavaScript` `Firebase` `Docker` `Nginx` |
+| ☄️ [ASTRA](https://github.com/brureads/astra-asteroid-tracker) | Interactive asteroid tracker using real NASA data and scientific visualizations. | `JavaScript` `NASA API` `Chart.js` |
+| 🌼 [Bloom](https://github.com/brureads/bloom) | Frutiger Aero-inspired wellness PWA with medication tracking, a mood journal and PDF reports. | `React` `TypeScript` `Vite` `PWA` |
+| 🪐 [Pink Hole Simulation](https://github.com/brureads/pink-hole-simulation) | Interactive artistic black hole simulation with 18,000 animated particles and plasma effects. | `Python` `Pygame CE` |
 
 ---
+
 ## languages & tools
 
 <p align="center">
